@@ -1,0 +1,18 @@
+Hi {first_name},
+
+I came across your profile and wanted to reach out. I'm a software engineer with [X years] of experience in [skills], and I'm actively exploring new opportunities in [domain].
+
+Your work as {job_title} at {company_name} caught my attention, and I'd love to learn more about any open roles your team might be hiring for.
+
+A quick snapshot of my background:
+  - [Highlight 1 — e.g. shipped X used by Y users]
+  - [Highlight 2 — e.g. led migration that cut latency by Z%]
+  - [Highlight 3 — relevant tech / domain expertise]
+
+Resume / portfolio: [Portfolio URL]
+LinkedIn: [LinkedIn URL]
+
+Would you be open to a brief chat, or could you point me to the right person on your team? Either way, I appreciate your time.
+
+Best regards,
+[Your Name]
